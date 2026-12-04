@@ -1,0 +1,209 @@
+1. What does CIA stand for?
+A. Cyber Intelligence Analysis
+B. Confidentiality, Integrity, Availability
+C. Control, Information, Authentication
+D. Confidentiality, Identification, Authorization
+Answer: B
+
+2. Which CIA property ensures that only authorized people can access information?
+A. Integrity
+B. Availability
+C. Confidentiality
+D. Authentication
+Answer: C
+
+3. Which malware spreads automatically between computers?
+A. Trojan
+B. Worm
+C. Virus
+D. Phishing
+Answer: B
+
+4. Which malware encrypts files and demands payment?
+A. Worm
+B. Trojan
+C. Ransomware
+D. Spyware
+Answer: C
+
+5. Which domain focuses on monitoring and responding to cyber incidents?
+A. GRC
+B. SOC
+C. AppSec
+D. Forensics
+Answer: B
+
+6. Which domain investigates digital evidence?
+A. SOC
+B. VAPT
+C. Digital Forensics
+D. AppSec
+Answer: C
+
+7. What is the primary purpose of Vulnerability Assessment?
+A. Exploit systems
+B. Find vulnerabilities
+C. Monitor logs
+D. Investigate evidence
+Answer: B
+
+8. What is the main difference between VA and PT?
+A. VA exploits, PT only scans
+B. VA finds vulnerabilities, PT demonstrates exploitation/impact
+C. They are identical
+D. PT is only automated
+Answer: B
+
+9. Which phase comes after Reconnaissance in the VAPT methodology?
+A. Reporting
+B. Scanning
+C. Remediation
+D. Retesting
+Answer: B
+
+10. What is reconnaissance?
+A. Exploitation
+B. Information gathering
+C. Malware analysis
+D. Password cracking
+Answer: B
+
+11. Which is passive reconnaissance?
+A. Port scanning
+B. OS fingerprinting
+C. Searching public information
+D. Service scanning
+Answer: C
+
+12. Which is active reconnaissance?
+A. Reading a public PDF
+B. Searching Google
+C. Port scanning
+D. Looking at public social media
+Answer: C
+
+13. What does an A DNS record represent?
+A. IPv6
+B. Mail server
+C. IPv4 address
+D. Alias
+Answer: C
+
+14. What does AAAA represent?
+A. IPv4
+B. IPv6
+C. Mail
+D. Nameserver
+Answer: B
+
+15. Which DNS record identifies mail servers?
+A. A
+B. NS
+C. MX
+D. TXT
+Answer: C
+
+16. Which record identifies authoritative nameservers?
+A. MX
+B. NS
+C. CNAME
+D. AAAA
+Answer: B
+
+17. What does CNAME represent?
+A. Mail server
+B. Alias
+C. IPv4
+D. IPv6
+Answer: B
+
+18. Which port is normally associated with SSH?
+A. 21
+B. 22
+C. 23
+D. 25
+Answer: B
+
+19. Which port is normally associated with HTTPS?
+A. 80
+B. 110
+C. 443
+D. 8080
+Answer: C
+
+20. Which port is normally associated with MySQL?
+A. 3306
+B. 3389
+C. 5432
+D. 8080
+Answer: A
+
+21. Which port is associated with RDP?
+A. 22
+B. 53
+C. 3306
+D. 3389
+Answer: D
+
+22. What does an open port indicate?
+A. Firewall blocked it
+B. Host is unreachable
+C. A service is listening
+D. Port does not exist
+Answer: C
+
+23. What does a filtered port generally indicate?
+A. A service definitely isn't running
+B. Firewall/filtering prevents determining its state
+C. Port is definitely open
+D. Host is offline
+Answer: B
+
+24. Which Nmap option performs service/version detection?
+A. -O
+B. -sS
+C. -sV
+D. -sU
+Answer: C
+
+25. Which command performs a DNS lookup?
+A. dig
+B. mkdir
+C. chmod
+D. ps
+Answer: A
+
+26. Which command can retrieve MX records?
+A. dig example.com MX
+B. mkdir example.com
+C. ps MX
+D. chmod MX
+Answer: A
+
+27. Which command can retrieve NS records?
+A. host -t NS example.com
+B. ls NS example.com
+C. ping NS example.com
+D. cd NS
+Answer: A
+
+28. Which tool is primarily used for network scanning?
+A. Nmap
+B. Autopsy
+C. SonarQube
+D. Splunk
+Answer: A
+
+29. Which tool is associated with exploitation in your Unit 1 material?
+A. Metasploit
+B. Nmap
+C. Autopsy
+D. Splunk
+Answer: A
+
+30. Which port is associated with DNS?
+A. 22
+B. 25
+C. 53
+D. 443
+Answer: C
